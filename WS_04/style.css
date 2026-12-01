@@ -87,7 +87,21 @@ p {
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     font-size:20px;
 }
-
+.responsive-container {
+      display: flex;
+      flex-wrap: wrap;
+    }
+    
+    .column {
+      flex: 1;
+      padding: 10px;
+    }
+    
+    @media (max-width: 600px) {
+      .column {
+        flex: 100%;
+      }
+    }
 .responsive {
   max-width: 100%;
   height: auto;
