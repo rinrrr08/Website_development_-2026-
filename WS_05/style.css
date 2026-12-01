@@ -1,6 +1,7 @@
-body
- {background-image: url(Black\ background2.png);}
 
+body {
+  background-image: url(Black\ background2.png);
+}
  .container {
   position: relative;
   text-align: center;
@@ -20,6 +21,13 @@ body
     0 0 5px #fbfbfb;
     font-style:italic;
     max-width: 100%;
+}
+
+@media screen and
+   (min-width: 400px) {
+  #div.centered {
+    font-size: 10px;
+  }
 }
 
 
@@ -52,7 +60,6 @@ ul li a {
   text-decoration: none;
 }
 
-
 #mainMenuToggle {
 	display: none;
 }
@@ -61,13 +68,13 @@ div.clearfloat {
 	clear: both;
 }
 
-/* Mobile */
-
 div.menuToggleBox label {
 	display: block;
 	padding-left: 2.3em;
 	font-size: 150%;
-	background: url(smallbow.png);
+	background: url(bow\ layout\ white.jpg) no-repeat left center;
+  padding: 12px;
+  position: relative;
 }
 
 #mainMenuToggle~ul {
@@ -79,13 +86,14 @@ div.menuToggleBox label {
 }
 
 #mainMenuToggle:checked~label {
-	background: url(/assets/images/png/closemenu.png) no-repeat left center;
+	background: url(bow\ layout\ white.jpg)  no-repeat left center;
 }
 
 div.menuToggleBox ul li {
 	float: none;
 	padding: 1ex 1em 1ex 1em;
 }
+
 .flex-container {
   display: flex;
   justify-content: space-around;
@@ -110,11 +118,11 @@ div.menuToggleBox ul li {
 .parent {
   position: relative;
   background-size: cover;
-  height: 1000px;
+  height: 1200px;
 }
 .child {
   position: relative;
-  top: 80%;
+  top: 65%;
   left: 50%;
   transform: translate(-50%, -50%);
   background-color: white;
@@ -141,23 +149,10 @@ p {
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     font-size:20px;
 }
-.responsive-container {
-      display: flex;
-      flex-wrap: wrap;
-    }
-    
-    .column {
-      flex: 1;
-      padding: 10px;
-    }
-    
-    @media (max-width: 600px) {
-      .column {
-        flex: 100%;
-      }
-    }
+
+
 .responsive-image {
-  max-width:100%;
+  max-width: 100%;
   height: auto;
 }
 
@@ -200,30 +195,4 @@ h3 {
   font-family: Arial, Helvetica, sans-serif;
   padding: 10px;
   border: none;
-
-}
-.responsive-image {
-      max-width: 100%;
-      height: auto;
-    }
-
-.media-query-box {
-      padding: 20px;
-      text-align: center;
-    }
-.container {  
-  display: flex;  
-}
-
- 
-  @media all and (max-width: 600px) {  
-
-  .container {  
-    flex-wrap: wrap;  
-  }  
-
-  .container li {  
-    flex-basis: 50%;  
-  }
-
 }

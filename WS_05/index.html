@@ -5,24 +5,51 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Welcome to Rin's clothing sale garage</title>
     <link rel="stylesheet" href="style.css">
+    <style>
+.container {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.column {
+  flex: 25%;
+  padding: 20px;
+}
+@media screen and (max-width: 992px) {
+  .column {
+    flex: 50%;
+  }
+}
+@media screen and (max-width: 600px) {
+  .container {
+    flex-direction: column;
+  }
+}
+.responsive-image {
+  max-width: 100%;
+  height: auto;
+}
+
+</style>
 </head>
 <body>
     <header>
-      <img src="pianobow2.png" alt="pianobow" width="250" height="250" style="position: relative; left: 63%; top: 220px;" class="responsive-image">
         <div class="image container">
         <img src="pianotextframe1.png" alt="frame" class="center" width="607" height="341">
        <div class="centered">Rin's Bunny House ❤︎</div>
       </div>
        <nav>
-	<ul class="container">
-		<li> <a href="#about">About</a> </li>
-		<li> <a href="#trending">Trending</a> </li>
-		<li> <a href="#contact">Contact</a> </li>
-    <li class="search">  
-      <input type="text" class="search-input" placeholder="Search">
-    </li>  
-  </ul>
-</nav>
+      <div class="menuToggleBox">
+	<input type="checkbox" id="mainMenuToggle">
+	<label for="mainMenuToggle"> Menu </label>
+	<ul>
+		<li> <a href="#about"> About </a> </li>
+		<li> <a href="#trending"> Trending </a> </li>
+		<li> <a href="#contact"> Contact </a> </li>
+	</ul>
+	<div class="clearfloat"></div>
+</div>
+      </nav>
     </header>
 <main>
     <div class="parent">
@@ -34,14 +61,15 @@
     <br>
     <br>
     <br>
-    <div class="responsive-container">
-      <div class="column">Column 1</div>
-      <div class="column">Column 2</div>
+    <h1>Brands</h1>
+    <div class="container">
+      <div class="column">
+        <img src="lizlisalogo.jpg" alt="logo" class="responsive-image">
+      </div>
+      <div class="column">
+        <img src="blackpeacenowlogo.jpg" alt="logo" class="responsive-image">
+      </div>
     </div>
-  <img src="musicalnotelayout.png" alt="musicnoteslayout-removebg-preview" width="1500">
-  <br>
-  <br>
-    <section id="trending">
     <h2>♫ Trending Items</h2>
      <div class="grid-container">
   <div class="grid-item">
@@ -66,7 +94,6 @@
     </section>
     </div>
     </div>
-    <div class="responsive-box"></div>
 </main>
 </body>
 <br>
@@ -77,7 +104,12 @@
 <br>
 <footer>
     <section id="contact">
-      <img src="music(2).png" alt="responsive Image" class="responsive-image" width="374" height="374" style="float:right;">
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
     <br>
     <br>
     <br>
