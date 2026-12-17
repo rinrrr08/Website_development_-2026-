@@ -1,9 +1,12 @@
 body {
     background-image: url(90d1df2a98cf132f776c037ce7738952.jpg)
 }
+
+
 img {
-    max-width: 100%;
+    max-width: 20vw;
     height: auto;
+
 }
 .container {
   position: relative;
@@ -17,6 +20,7 @@ img {
   left: 50%;
   transform: translate(-50%, -50%);
 }
+
 @keyframes pulse {
             0% {
                 transform: scale(1);
@@ -30,7 +34,7 @@ img {
         }
         .pulse {
             border-radius: 50%;
-            animation: pulse 0.5s infinite;
+            animation: pulse 1s infinite;
         }
 
 .column {
@@ -46,9 +50,10 @@ img {
 a {
   text-decoration: none;
   color: rgb(201, 2, 2);
-  font-size: 16px;
+  font-size: 20px;
   font-family: 'Times New Roman', Times, serif;
-  text-shadow: 0 0 3px #ff0000;
+  font-weight: 700;
+ 
 }
 
 h1 {
@@ -61,10 +66,19 @@ p {
   font-size: 20px;
 }
 
+.flex-container {
+  display:flex;
+  justify-content: flex-end;
+  margin-left: auto;
+  width: 10%;
+  height: inherit;
+  background-color: white;
+}
+
 .parent {
   position: relative;
   background-size: cover;
-  height: 1400px;
+  height: 1600px;
 }
 .child {
   position: relative;
@@ -82,6 +96,7 @@ p {
   grid-template-columns: auto auto auto ;
   grid-gap: 10px;
   position:relative;
+
   
 }
 
@@ -104,12 +119,14 @@ h2 {
 button {
   background-color: #a71515;
   border: none;
+  border-radius: 15px;
   font-size: 20px;
   padding: 10;
   color: #f2f2f2;
   cursor: pointer;
   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
   text-shadow: 0 0 3px #f90d0d;
+  
 }
 h3 {
    color: #a71515;
@@ -168,6 +185,7 @@ input[type=submit]:hover {
 .gallery {
   display: flex;
   gap: 10px;
+  justify-self: center;
 }
 
 .gallery img {
@@ -184,9 +202,22 @@ h5 {
     color: rgb(201, 2, 2);
     font-size: 20px;
 }
+h6 {
+  color: rgb(255, 255, 255);
+  font-size: 30px;
+  text-shadow: 0 0 3px #9b0606;
+  text-align: center;
+}
 
 @media (min-width: 769px) {
     .img {
          max-width: 100%;
     }
+}
+@media (min-width: 600px) {
+  .header {grid-area: 1 / span 6;}
+  .menu {grid-area: 2 / span 1;}
+  .content {grid-area: 2 / span 4;}
+  .facts {grid-area: 3 / span 6;}
+  .footer {grid-area: 4 / span 6;}
 }

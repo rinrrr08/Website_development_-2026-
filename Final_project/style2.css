@@ -2,7 +2,7 @@ body {
     background-image: url(90d1df2a98cf132f776c037ce7738952.jpg)
 }
 img {
-    max-width: 30vw;
+    max-width: 20vw;
     height: auto;
 }
 .container {
@@ -30,7 +30,7 @@ img {
         }
         .pulse {
             border-radius: 50%;
-            animation: pulse 0.5s infinite;
+            animation: pulse 1s infinite;
         }
 
 .column {
@@ -46,10 +46,13 @@ img {
 a {
   text-decoration: none;
   color: rgb(201, 2, 2);
-  font-size: 16px;
+  font-size: 20px;
+  max-width: 30vw;
+  height: auto;
   font-family: 'Times New Roman', Times, serif;
-  text-shadow: 0 0 3px #ff0000;
+  font-weight: 700;
 }
+
 
 h1 {
     color: #bc1c1c;
@@ -64,7 +67,7 @@ p {
 .parent {
   position: relative;
   background-size: cover;
-  height: 1100px;
+  height: 1000px;
 }
 .child {
   position: relative;
@@ -165,6 +168,10 @@ input[type=submit]:hover {
   padding: 5px 7px;
   position: relative;
 }
+.flex-item {
+  background-color: none;
+}
+
 label {
     font-size: 15px;
     color: #934b4b;
@@ -193,4 +200,11 @@ h5 {
     .img {
          max-width: 100%;
     }
+}
+@media (min-width: 600px) {
+  .header {grid-area: 1 / span 6;}
+  .menu {grid-area: 2 / span 1;}
+  .content {grid-area: 2 / span 4;}
+  .facts {grid-area: 3 / span 6;}
+  .footer {grid-area: 4 / span 6;}
 }

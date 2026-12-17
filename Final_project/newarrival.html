@@ -13,29 +13,29 @@
 </head>
 <body>
     <header>
-      <div class="image container"> 
+      <div class="image container">
          <div class="pulse">
-      <img src="rinbloodclinic.png" class="center" width="367" height="328" max-width="30vw"></div>
+      <img src="rinbloodclinic.png" class="center" width="367" height="328"></div>
       </div>
         <div class="row">
       <div class="column">
      <div class="image container">
-        <img src="laceoverlay (1).png" alt="frame" height="96" width="192">
+        <img src="laceoverlay (1).png" alt="frame" height="115" width="230">
        <div class="centered"><a href="index.html">Home</a></div>
       </div></div>
        <div class="column">
       <div class="image container">
-        <img src="laceoverlay (1).png" alt="frame" height="96" width="192">
+        <img src="laceoverlay (1).png" alt="frame" height="115" width="230">
        <div class="centered"><a href="about.html">About</a></div>
       </div></div>
        <div class="column">
        <div class="image container">
-        <img src="laceoverlay (1).png" alt="frame" height="96" width="192">
+        <img src="laceoverlay (1).png" alt="frame" height="115" width="230">
        <div class="centered"><a href="newarrival.html">New Arrival</a></div></div>
       </div>
       <div class="column">
      <div class="image container">
-        <img src="laceoverlay (1).png" alt="frame" height="96" width="192">
+        <img src="laceoverlay (1).png" alt="frame" height="115" width="230">
        <div class="centered"><a href="contact.html">Contact</a></div></div>
        </div>
        </div>
@@ -43,6 +43,11 @@
     <main>
       <div class="parent">
       <div class="child">
+        <div class="flex-container">
+          <div class="flex-item">
+            <img src="pillsredicon.png" alt="pills" width="150" height="150">
+          </div>
+        </div>
         <h2>New Arrival ⛨</h2>
         <p>
         </p>
@@ -94,6 +99,17 @@
        </div>
 </div>
       </div>
+      
+      <h6>Click on the heart to listen to the heartbeats ♥︎</h6>
+        <audio id="audio_play">
+  <source src="Medicine.mp3" type="audio/ogg">
+  <source src="Medicine.mp3" type="audio/mpeg">
+Your browser does not support the audio element.
+</audio>
+<div class="gallery">
+<img src="heartbeat.jpg" class="center" onClick="document.getElementById('audio_play').play(); return false;">
+<img src="Playbutton2.png" class="center" width="71" height="68" onClick="document.getElementById('audio_play').pause(); return false;">
+</div>
     </main>
     <footer><h5>Rin Tran
   <a href="rintr0205@gmail.com">rintr0205@gmail.com</a></h5></footer>
